@@ -28,6 +28,9 @@
 		<relationship name="timeline">
 			<destination>{607378db-4656-4e6a-990f-adc4ff7cc81a}</destination>
 		</relationship>
+		<relationship name="banks">
+			<destination>{5ad81bd8-e044-4b3c-887e-d514ddc3f801}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixer" id="{daff64cc-e88d-41e0-9487-dad828a39578}">
 		<relationship name="masterBus">
@@ -73,7 +76,7 @@
 	</object>
 	<object class="MultiSound" id="{bd7e08aa-fcad-4b76-8301-b7c4ade3886e}">
 		<property name="length">
-			<value>0.5</value>
+			<value>0.22</value>
 		</property>
 		<relationship name="sounds">
 			<destination>{4638e60a-a18e-4b74-b827-4bb4bcf758f2}</destination>

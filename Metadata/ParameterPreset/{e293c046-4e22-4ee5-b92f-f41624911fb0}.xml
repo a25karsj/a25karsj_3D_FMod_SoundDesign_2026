@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{e293c046-4e22-4ee5-b92f-f41624911fb0}">
+		<property name="name">
+			<value>Surface</value>
+		</property>
+		<relationship name="folder">
+			<destination>{952e4a26-db05-4e09-a680-8136d167aea4}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{3d460adb-4cb4-4fbe-bafa-823635634d8a}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{3d460adb-4cb4-4fbe-bafa-823635634d8a}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>3</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Rock</value>
+			<value>Wood</value>
+			<value>Grass</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
