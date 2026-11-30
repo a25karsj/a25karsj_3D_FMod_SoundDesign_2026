@@ -113,7 +113,7 @@
 			<value>1.6887908839786439</value>
 		</property>
 		<property name="pitch">
-			<value>16</value>
+			<value>-15.5</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{b7ddeb8b-ce85-476a-af53-1ca07d9b15de}</destination>
@@ -144,7 +144,7 @@
 			<value>1.6887908839786439</value>
 		</property>
 		<property name="pitch">
-			<value>-9.5</value>
+			<value>-15</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{93cbbba1-c252-490f-8cab-614397cd9d29}</destination>
@@ -173,6 +173,9 @@
 	<object class="SingleSound" id="{65df5764-7ade-4473-9980-f1b7c0527275}">
 		<property name="length">
 			<value>1.6887908839786439</value>
+		</property>
+		<property name="pitch">
+			<value>-15</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{18d4fc12-e42e-4273-90d1-646a92ca699c}</destination>
