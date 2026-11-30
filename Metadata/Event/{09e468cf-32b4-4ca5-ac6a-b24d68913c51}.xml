@@ -91,6 +91,9 @@
 		<property name="start">
 			<value>1</value>
 		</property>
+		<property name="pitch">
+			<value>2</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{da34d82b-e06e-4704-a53a-35103cb2e587}</destination>
 		</relationship>
@@ -98,6 +101,9 @@
 	<object class="SingleSound" id="{993646d6-af90-46ef-8cc8-7098f1516a9f}">
 		<property name="start">
 			<value>2</value>
+		</property>
+		<property name="pitch">
+			<value>-1.39999998</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{0cb2b10b-fd89-4715-8e52-8e2f4fc798d6}</destination>
@@ -107,6 +113,9 @@
 		<property name="start">
 			<value>3</value>
 		</property>
+		<property name="pitch">
+			<value>-2</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{65e11175-de72-4721-b23c-8836e546c6d7}</destination>
 		</relationship>
@@ -115,8 +124,11 @@
 		<property name="start">
 			<value>4</value>
 		</property>
+		<property name="volume">
+			<value>-3.5</value>
+		</property>
 		<property name="pitch">
-			<value>14.5</value>
+			<value>3.20000005</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{65e11175-de72-4721-b23c-8836e546c6d7}</destination>
