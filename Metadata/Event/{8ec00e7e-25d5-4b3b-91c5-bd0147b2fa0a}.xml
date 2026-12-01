@@ -111,6 +111,9 @@
 		<property name="start">
 			<value>1</value>
 		</property>
+		<property name="volume">
+			<value>-7</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{2854da17-f990-447b-9959-e1187642ab70}</destination>
 			<destination>{9eea4476-9063-4828-a7d6-962ca48002a2}</destination>
@@ -119,6 +122,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{13a39420-48d2-41f4-a5be-b0b309f0d6e2}">
+		<property name="volume">
+			<value>-15.5</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{65564eca-b895-48b0-b1d1-872fa29fe775}</destination>
 			<destination>{6e417a45-6dac-4287-93eb-ae799789987b}</destination>
@@ -143,6 +149,9 @@
 		<property name="length">
 			<value>2</value>
 		</property>
+		<property name="volume">
+			<value>-3.5</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{d574d30b-9c31-4a7c-b8a1-c23f37c15198}</destination>
 			<destination>{521a0a9c-da05-4c6a-aaaf-90c906fb8b47}</destination>
@@ -152,6 +161,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{28c61f27-4275-463f-a38d-f8f1ed668cc5}">
+		<property name="volume">
+			<value>-18.5</value>
+		</property>
 		<property name="name">
 			<value>Clothes</value>
 		</property>
