@@ -5,7 +5,7 @@
 			<value>Ambiance_Outdoor</value>
 		</property>
 		<property name="outputFormat">
-			<value>2</value>
+			<value>5</value>
 		</property>
 		<relationship name="folder">
 			<destination>{178fc06c-8d3d-4ba5-acf0-7540808514c1}</destination>
@@ -100,6 +100,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{4014513c-9743-4afb-be08-4677e5c8274c}">
+		<property name="volume">
+			<value>-8</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -137,11 +140,9 @@
 	<object class="MixerBusEffectChain" id="{afee8a2d-06b6-42ee-a5ef-a31cb7de2e96}">
 		<relationship name="effects">
 			<destination>{45efd794-0a5e-466e-a091-14b100d20bbd}</destination>
-			<destination>{8f4b71d7-c94c-47b4-825c-654ce709a019}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{44534d99-a83f-4008-9b1d-a1674d202a7b}" />
 	<object class="MixerBusFader" id="{6bb41856-f097-42d8-a682-4c90031599ac}" />
 	<object class="MixerBusFader" id="{45efd794-0a5e-466e-a091-14b100d20bbd}" />
-	<object class="SpatialiserEffect" id="{8f4b71d7-c94c-47b4-825c-654ce709a019}" />
 </objects>
