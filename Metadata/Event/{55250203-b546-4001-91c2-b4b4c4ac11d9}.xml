@@ -82,7 +82,7 @@
 			<value>0.35945578231292519</value>
 		</property>
 		<property name="volume">
-			<value>-19.5</value>
+			<value>-12</value>
 		</property>
 		<relationship name="sounds">
 			<destination>{f9faa62f-c288-4331-92e7-59ac709bfc63}</destination>
