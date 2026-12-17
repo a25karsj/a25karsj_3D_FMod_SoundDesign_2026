@@ -109,9 +109,6 @@
 	</object>
 	<object class="MixerBusPanner" id="{9ab30946-db86-45a2-a778-b5763c4595b3}" />
 	<object class="SingleSound" id="{5912760e-fb34-4e2e-8f5a-303f202fed5b}">
-		<property name="start">
-			<value>0.5</value>
-		</property>
 		<property name="length">
 			<value>3.2814285714285716</value>
 		</property>
@@ -134,11 +131,8 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{7b008eb0-9e75-490e-9865-a24d68e3b3b6}">
-		<property name="start">
-			<value>0.5</value>
-		</property>
 		<property name="length">
-			<value>2.5</value>
+			<value>3.2814285714285716</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{11ad6d67-4e6e-49fb-8cde-cf10a3899474}</destination>
@@ -159,11 +153,14 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{9709e558-13d2-4eca-a30c-710818d8aa13}">
+		<property name="start">
+			<value>3.2814285714285716</value>
+		</property>
 		<property name="length">
 			<value>1.8802083333333333</value>
 		</property>
 		<property name="pitch">
-			<value>-4.5</value>
+			<value>10.5</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{cdac4e5f-11fc-465b-8406-a8ee2b4f8688}</destination>
